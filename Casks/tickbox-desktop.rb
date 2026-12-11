@@ -1,10 +1,10 @@
 cask "tickbox-desktop" do
-  version "0.17.0"
-  sha256 "2cd8a2476e83a2460f746ff35cfe3d2ddf09295e8744eb340088f87bc8c3d70e"
+  version "0.18.0"
+  sha256 "23d89f772c60dc53c5deae87e1fb96026e093adfb6aab0226dba6348c2d871e5"
 
   url "https://github.com/fadyelgendy/tickbox/releases/download/v#{version}/tickbox-gui_macOS.zip"
-  name "tickbox"
-  desc "Desktop app for the tickbox task manager"
+  name "TickBox"
+  desc "Desktop app for the TickBox task manager"
   homepage "https://github.com/fadyelgendy/tickbox"
 
   depends_on macos: ">= :monterey"
