@@ -1,6 +1,6 @@
 cask "tickbox-desktop" do
-  version "0.15.0"
-  sha256 "c7034ea3a3f51e0293a412cfa6980fddafc9523c46ad410adb80266340491d05"
+  version "0.16.0"
+  sha256 "5931492c5d751881d61564aa04a7a06c9ac69fef20592faa8556443081cd5de3"
 
   url "https://github.com/fadyelgendy/tickbox/releases/download/v#{version}/tickbox-gui_macOS.zip"
   name "tickbox"
